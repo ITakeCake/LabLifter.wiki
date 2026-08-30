@@ -1,5 +1,3 @@
-# LabLifter wiki
-
 LabLifter is a smart checklist on a USB stick for the heavyweight installers that Intune and SCCM cannot carry. This wiki documents the application catalog: what is supported, how each card installs, how it proves it is really installed, and what a human still has to do.
 
 Everything here is generated from [`gui/config/apps.json`](https://github.com/ITakeCake/LabLifter/blob/main/gui/config/apps.json), the same file the deployment engine runs from, so it cannot drift from what the tool actually does.
