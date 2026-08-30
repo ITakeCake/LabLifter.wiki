@@ -54,7 +54,7 @@ Quoted from `apps.json`. These record why the card is built the way it is.
 
 **install target is a network share ON PURPOSE**
 
-> The shortcut points at \\fileserver\pub$\Chemistry and that is CORRECT - do not 'fix' it to a local path. From the bat's own comments: "This is a space for the Chemistry IST to update files used in their labs. They update content, we make sure shortcuts stay on the desktop." The content lives on the share by design so the chemistry IST can update it without re-imaging.
+> The shortcut points at \\fileserver\share$\Chemistry and that is CORRECT - do not 'fix' it to a local path. From the bat's own comments: "This is a space for the Chemistry IST to update files used in their labs. They update content, we make sure shortcuts stay on the desktop." The content lives on the share by design so the chemistry IST can update it without re-imaging.
 > CONTRAST WITH IMAGEJ, which is the opposite case: 10104, 10105 and 10106 all shout ">MAKE SURE IT'S POINTING TO THE C: DRIVE AND NOT NASPROD<" because ImageJ must run locally. Two shortcuts, two opposite rules - hence this note.
 
 **install verified**
@@ -67,4 +67,4 @@ Quoted from `apps.json`. These record why the card is built the way it is.
 
 **detect note**
 
-> method:path on the .LNK itself, because the shortcut IS the deliverable. Do NOT be tempted to test whether \\fileserver\pub$\Chemistry resolves - that share is unreachable off-network and from the imaging bench, and a machine can be correctly configured while the share is unreachable.
+> method:path on the .LNK itself, because the shortcut IS the deliverable. Do NOT be tempted to test whether \\fileserver\share$\Chemistry resolves - that share is unreachable off-network and from the imaging bench, and a machine can be correctly configured while the share is unreachable.

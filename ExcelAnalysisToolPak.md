@@ -46,7 +46,7 @@ Quoted from `apps.json`. These record why the card is built the way it is.
 
 **install note**
 
-> Enables Analysis ToolPak AND Analysis ToolPak - VBA. Source of truth is postdeploy\10103\Excel Data Analysis Add-Ons.pdf - an email from a Biological Sciences professor to the lab IT lead, 18 Apr 2023, subject 'a lab work request'. The steps: Options > Add-ins > Manage: Excel Add-ins > Go, tick BOTH Analysis boxes, OK, then confirm a 'Data Analysis' button appears under the Data tab.
+> Enables Analysis ToolPak AND Analysis ToolPak - VBA. Source of truth is postdeploy\10103\Excel Data Analysis Add-Ons.pdf - an email from a Biological Sciences professor to the lab IT lead, April 2023. The steps: Options > Add-ins > Manage: Excel Add-ins > Go, tick BOTH Analysis boxes, OK, then confirm a 'Data Analysis' button appears under the Data tab.
 > Her warning is the reason this is scripted rather than written as a checklist step: 'just highlighting the ones on the main add-in page doesn't seem to add them in'. Selecting the row is not the same as ticking the box in the Go dialog, and the difference is invisible until a student needs the tool mid-class.
 
 **install per user trap**
