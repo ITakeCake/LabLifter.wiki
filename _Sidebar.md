@@ -1,6 +1,6 @@
 ## LabLifter
 
-* [Home](Home)
+* [LabLifter Wiki](LabLifter-Wiki)
 * [Supported Applications](Supported-Applications)
 * [Install Methods](Install-Methods)
 * [Detection](Detection)
