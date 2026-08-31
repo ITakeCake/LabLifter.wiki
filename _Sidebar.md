@@ -1,6 +1,7 @@
 ## LabLifter
 
 * [LabLifter Wiki](LabLifter-Wiki)
+* [Setting up a master](Setting-up-a-master)
 * [Supported Applications](Supported-Applications)
 * [Install Methods](Install-Methods)
 * [Detection](Detection)

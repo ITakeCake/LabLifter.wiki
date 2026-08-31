@@ -4,6 +4,7 @@ Everything here is generated from [`gui/config/apps.json`](https://github.com/IT
 
 ## Start here
 
+* [Setting up a master](Setting-up-a-master), how to turn a PC into the fleet master and cut sticks from it.
 * [Supported Applications](Supported-Applications), all 81 cards in one table.
 * [Install Methods](Install-Methods), the install methods and every option a card can set.
 * [Detection](Detection), how a card proves the application is really on the machine.
